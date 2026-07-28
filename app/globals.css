@@ -1,0 +1,276 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-c-white text-bold-black;
+    font-family: "Poppins", sans-serif;
+  }
+}
+
+.about.employment {
+  @apply p-0;
+}
+
+.about h2 {
+  @apply sm:text-2xl-2 text-2xl font-semibold;
+}
+
+.about p {
+  @apply text-base leading-loose;
+}
+
+.wp-block-gallery {
+  @apply my-5 flex gap-5;
+}
+
+.wp-block-image img {
+  @apply h-full w-full object-cover;
+}
+
+.wp-block-gallery.has-nested-images.columns-default.is-cropped:last-of-type {
+  @apply grid grid-cols-3;
+}
+
+.wp-block-gallery.has-nested-images.columns-default.is-cropped:last-of-type
+  .wp-block-image.size-large:last-child {
+  @apply col-start-1 col-end-4;
+}
+
+.about-content {
+  @apply max-w-sub-container;
+}
+
+.pioneer-service-container {
+  @apply max-w-sub-container-2;
+}
+
+.pioneer-service-container-first-child > p:first-child {
+  @apply text-primary-500 sm:max-w-3/4 md:max-w-3/5 xl:max-w-1/2;
+}
+
+.pioneer-service-container p {
+  @apply text-base leading-snug;
+}
+
+.pioneer-service-container p strong {
+  @apply font-medium leading-6 text-primary-500;
+}
+
+.pioneer-service-container p strong i {
+  @apply text-primary-500;
+}
+
+.pioneer-service-container h2 {
+  @apply sm:text-2xl-2 mt-8 text-2xl font-semibold;
+  text-decoration: none;
+}
+
+.pioneer-service-container h2 u {
+  text-decoration: none;
+}
+
+.pioneer-service-container h3 {
+  @apply mt-8 text-xl font-medium;
+  text-decoration: none;
+}
+
+.pioneer-service-container h4 {
+  @apply mt-8 text-lg font-normal;
+  text-decoration: none;
+}
+
+.pioneer-service-container a {
+  @apply break-words text-primary-500;
+}
+
+.pioneer-service-container p strong a {
+  @apply text-lg xs:text-xl;
+}
+
+.pioneer-service-container a:hover {
+  @apply text-black transition-all duration-300;
+}
+
+.ypt-membership-programme > div {
+  @apply flex flex-col gap-y-3;
+}
+
+.about a {
+  @apply text-primary-500;
+}
+
+.about a:hover {
+  @apply text-black transition-all duration-300;
+}
+
+.react-multiple-carousel__arrow.react-multiple-carousel__arrow--right {
+  @apply z-10;
+}
+
+.tours-container {
+  @apply pt-2 lg:pt-2.5;
+}
+
+.tours-content-container {
+  @apply max-w-sub-container;
+}
+
+.tours-content-container p {
+  @apply text-base leading-snug;
+}
+
+.tours-content-container p strong {
+  @apply text-lg font-medium leading-6 xs:text-xl;
+}
+
+.tours-content-container h3 {
+  @apply mt-8 text-xl font-medium;
+  text-decoration: none;
+}
+
+.tours-content-container h4 {
+  @apply mt-8 text-lg font-normal;
+  text-decoration: none;
+}
+
+.tours-content-container a {
+  @apply break-words text-primary-500;
+}
+
+.tours-content-container ul {
+  @apply flex flex-col gap-y-2;
+}
+
+.tours-content-container ul li {
+  @apply text-primary-500;
+}
+
+.tours-content-container p strong a {
+  @apply text-lg xs:text-xl;
+}
+
+.tours-content-container a:hover {
+  @apply text-black transition-all duration-300;
+}
+
+.group-tours-content p strong {
+  @apply text-base leading-snug text-primary-500;
+}
+
+.independent-tours-content-table-container {
+  @apply w-full overflow-x-scroll;
+}
+
+.independent-tours-content-table-container table {
+  @apply w-full;
+}
+
+.independent-tours-content-table-container table thead {
+  @apply bg-primary-500;
+}
+
+.independent-tours-content-table-container th {
+  @apply min-w-40 p-2 pl-10 text-left;
+}
+
+.independent-tours-content-table-container thead tr > th:nth-child(1) {
+  @apply pl-2;
+}
+
+.independent-tours-content-table-container tbody td {
+  @apply min-w-40 p-2 pl-10 text-left align-top;
+}
+
+.independent-tours-content-table-container tbody tr > td:nth-child(1) {
+  @apply pl-2;
+}
+
+.independent-tours-content-table-container tbody tr > td:nth-child(2) {
+  @apply max-w-xl;
+}
+
+.independent-tours-content-table-container tbody td strong {
+  @apply w-full;
+}
+
+.independent-tours-content-table-container tr:nth-child(even) {
+  @apply bg-white px-24;
+}
+
+.independent-tours-content-table-container tr:hover {
+  @apply bg-milk-white;
+}
+
+a {
+  @apply cursor-pointer;
+}
+
+.swiper {
+  width: 100% !important;
+  margin: 0;
+}
+
+.swiper-wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.swiper-pagination {
+  display: none !important;
+}
+
+.swiper-slide {
+  width: max-content !important;
+}
+
+.swiper-transitions > .swiper-wrapper {
+  transition-timing-function: ease-in-out !important;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  display: none !important;
+}
+
+.wp-block-columns {
+  display: flex;
+  margin-bottom: 1.75em;
+  box-sizing: border-box;
+  gap: 16px;
+}
+
+.country-content h1 {
+  @apply py-5 text-3xl;
+}
+
+.country-content p {
+  @apply py-5;
+}
+
+.whoWeAre p {
+  @apply text-zinc-600;
+}
+
+.whoWeAre span {
+  @apply text-rose-500;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  -webkit-appearance: none;
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #d8464d;
+  box-shadow: 0 0 1px rgba(255, 255, 255, 0.5);
+}
+
+.mail-list-bg {
+  /* background: url("https://www.youngpioneertours.com/wp-content/themes/ypt/images/shadow.png");
+  background-size: contain; */
+}
